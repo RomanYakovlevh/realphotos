@@ -27,7 +27,7 @@ SECRET_KEY = 'django-insecure-z6zpagjw9r2*=py=d2$$2y&v&&1ujh-*9oi(#+*3_j@%#_7wzt
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = ['https://api.realphotos.pro']
 
 #CORS_ALLOWED_ORIGINS = [
 #    #"http://localhost:5173",  # your npm dev server
