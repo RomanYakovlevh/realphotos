@@ -1,0 +1,7 @@
+*.exe
+*.png
+*.jpg
+*.pyc
+/venv
+*_initial.py
+*db.sqlite3
